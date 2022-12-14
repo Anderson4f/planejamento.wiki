@@ -1,0 +1,1 @@
+Matéria sobre planejamento patrimonial publicada no [jusbrasil](https://olavoferenshitz9536.jusbrasil.com.br/artigos/1718839357/planejamento-patrimonial-o-que-e-e-como-funciona)
